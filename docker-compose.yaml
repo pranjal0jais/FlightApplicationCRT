@@ -1,0 +1,13 @@
+services:
+  flight-db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: rbu_evaluation
+    ports:
+      - "3306:3306"
+    volumes:
+      - flight_data:/var/lib/mysql
+
+volumes:
+  flight_data:
